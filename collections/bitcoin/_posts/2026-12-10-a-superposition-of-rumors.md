@@ -13,6 +13,7 @@ tags:
 - Writing
 - thoughts
 image: /assets/images/a-superposition-of-rumors.jpg
+social_image: /assets/images/a-superposition-of-rumors-card.jpg
 ---
 
 Has everyone lost their God-damn minds? The last thing I want to do is add to the pile of half-informed takes on post-quantum cryptography. But I feel like I have no choice!

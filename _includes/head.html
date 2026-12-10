@@ -2,30 +2,22 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-{% capture fullTitle %}
-  {% if page.title %}
-    {% if page.subtitle %}
-      {{ page.title | escape }} - {{ page.subtitle | escape }} | {{ site.title }}
-    {% else %}
-      {{ page.title | escape }} | {{ site.title }}
-    {% endif %}
-  {% else %}
-    {{ site.title | escape }}
-  {% endif %}
-{% endcapture %}
-<title>{{ fullTitle }}</title>
-<meta name="description" content="{% if page.description %}{{ page.description | escape }}{% else %}{{ site.description }}{% endif %}">
+{% assign card_title = page.title | default: site.title %}
+{% assign description = page.description | default: page.subtitle | default: site.description | strip %}
+{% assign card_image = page.social_image | default: page.image | default: site.default_img | absolute_url %}
+<title>{% if page.title %}{{ page.title | escape }}{% if page.subtitle and page.layout != 'post' %} - {{ page.subtitle | escape }}{% endif %} | {% endif %}{{ site.title | escape }}</title>
+<meta name="description" content="{{ description | escape }}">
 
 <meta itemprop="name" content="{{ site.name }}">
-<meta itemprop="description" content="{% if page.description %}{{ page.description | escape }}{% else %}{{ site.description }}{% endif %}">
+<meta itemprop="description" content="{{ description | escape }}">
 <meta itemprop="image" content="{% if page.image %}{{ page.image | absolute_url }}{% else %}{{ site.default_img | absolute_url }}{% endif %}">
 
 <meta property="og:url" content="{{ page.url | absolute_url }}">
 <meta property="og:type" content="website">
-<meta property="og:title" content="{{ fullTitle }}">
+<meta property="og:title" content="{{ card_title | escape }}">
 <meta property="og:site_name" content="{{ site.title }}">
-<meta property="og:description" content="{% if page.description %}{{ page.description | escape }}{% else %}{{ site.description }}{% endif %}">
-<meta property="og:image" content="{% if page.image %}{{ page.image | absolute_url }}{% else %}{{ site.default_img | absolute_url }}{% endif %}">
+<meta property="og:description" content="{{ description | escape }}">
+<meta property="og:image" content="{{ card_image | escape }}">
 
 <!-- Lightning Address for Alby's Value4Value extensions -->
 {% capture shortName %}{{ page.redirect_from | replace: '/', '' }}{% endcapture %}
@@ -58,18 +50,13 @@
 <!-- Twitter cards -->
 <meta name="twitter:site"    content="@{{ site.title }}">
 <meta name="twitter:creator" content="@{{ site.twitter_username }}">
-<meta name="twitter:title"   content="{{ fullTitle }}">
+<meta name="twitter:title"   content="{{ card_title | escape }}">
 <meta name="twitter:url"     content="{{ page.url | absolute_url }}">
 
-<meta property="twitter:description" content="{% if page.description %}{{ page.description | escape }}{% else %}{{ site.description }}{% endif %}">
+<meta property="twitter:description" content="{{ description | escape }}">
 
-{% if page.image %}
-<meta name="twitter:card"  content="summary_large_image">
-<meta name="twitter:image" content="{{ page.image | absolute_url }}">
-{% else %}
-<meta name="twitter:card"  content="summary">
-<meta name="twitter:image" content="{{ site.default_img | absolute_url }}">
-{% endif %}
+<meta name="twitter:card"  content="{% if page.social_image or page.image %}summary_large_image{% else %}summary{% endif %}">
+<meta name="twitter:image" content="{{ card_image | escape }}">
 <!-- end of Twitter cards -->
 
 <link rel="apple-touch-icon" sizes="180x180" href="{{ '/apple-touch-icon.png' | prepend: site.baseurl }}">
