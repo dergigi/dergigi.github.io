@@ -12,9 +12,9 @@ So, there's a rumor going around that elliptic curve cryptography has been "brok
 
 Keep in mind that, right now, all we have is speculation[^speculation], because all we have is announcements of announcements. There is nothing of substance. The papers that were dropped are entirely underwhelming (and, so far, unrelated to elliptic curve cryptography). The official statements tell us to move to new cryptography *now* on the one hand, while assuring us there's *no immediate threat* on the other hand.
 
-Schizoposting[^schizoposting] by the NSA, vagueposting by everyone else.
+Schizoposting by the NSA, vagueposting by everyone else.
 
-Great.
+Great.[^schizoposting]
 
 Even if the curve that bitcoin uses (which is `secp256k1`, and thus has different parameters than the aforementioned `secp256r1` that is in everyone's TV, smart fridge, and toaster) is "broken" somehow, meaning that it can be cracked in a classical way given enough time and compute, bitcoin is still fine.[^bounties]
 
