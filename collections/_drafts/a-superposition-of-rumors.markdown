@@ -4,3 +4,42 @@ title: "A Superposition of Rumors"
 author: Gigi
 ---
 
+Has everyone lost their God-damn minds? The last thing I want to do is opine on the current situation, and add to the pile of half-informed takes on post-quantum cryptography. But I feel like I have no choice!
+
+So, there's a rumor going around that elliptic curve cryptography has been "broken" - a couple of curves, if the rumors are to be believed, but I want to specifically focus on `secp256r1`. I have to say "broken" with air-quotes, because as everyone should know by now, when cryptographers say that something is "broken" it means something very different than when normal people talk about things being broken. It means that the cryptographic assumptions aren't as strong as we thought they would be, meaning that an algorithm provides weaker protection, meaning that instead of a gazillion years it might only take a thousand years to break something. Okay. Fine.
+
+Keep in mind that, right now, all we have is speculation (footnote: "read: nobody knows shit about fuck"), because all we have is rumors. There is _nothing_ of substance. The papers that were dropped are entirely underwhelming (and, so far, unrelated to elliptic curve cryptography).
+
+Even if the curve that bitcoin uses (which is `secp256k1`, and thus has different parameters than the aforementioned secp256r1 that is in everyone's TV, smart fridge, and toaster) is "broken" somehow, meaning that it can be cracked in a classical way given enough time and compute, bitcoin is still fine. 
+
+"What? Bitcoin is fine? I thought it's the end of the world!" 
+
+Look. I understand that you would think that. If I'd be plugged into the outrage algo 24/7 I would probably be worried too. But I'm not. Now take a deep breath, relax, and remind yourself as to how bitcoin works.
+
+First of all, bitcoin doesn't use encryption. Thus it's not prone to collect-now-encrypt-later attacks that most three-letter-agencies are worried about right now (if the rumors are true) (footnote: yes, there might be edge cases with silent payments et al, but that's at worst a loss of privacy, not a loss of coins). 
+
+Second of all, the most commonly used address types don't even expose the public key in the first place (except during the brief window of time between transaction broadcast and settlement), so any novel attack that allows someone to somehow brute-force the associated private key from a known public key can't even be done! (Footnote: Unless SHA-256 is broken too, but lucky for us there are no rumors of that sort going around right now! Phew.) And if such a novel attack exists (reminder: it's all rumors!) I doubt that it could be executed in meaningful time, which is to say in less than 10 minutes.
+
+Third of all, the rest of the bitcoin system is entirely unaffected. Bitcoin mining, which is to say proof-of-work, doesn't need any secret information to provide data integrity and authenticity assurances. There is no private key, there is no certificate authority, there is no cabal of signers that determine whose "stake" is valid or not. It's all out in the open, publicly verifiable, using nothing but hashes. (I wrote about that in [Inalienable Property Rights] a long time ago.)
+
+Anyway. All of the above is Bitcoin 101, and it saddens me to see that so many commentators / talking heads / podcasters get these basics wrong. (Even some of the developers are confused, it seems!) 
+
+It's been over a week now since the rumors started, and I'm still shaking my head. I thought that people would come to their senses. I thought that cooler heads would prevail. It seems that the opposite is happening, with seasoned core developers agreeing to fast-track new signature types. (Link: https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166) I wouldn't be shaking my head as hard as am if the proposal wouldn't be accompanied by panicked statements, but unfortunately it is. Quote: "If we activate a fork in February [...] we *might* survive." (Link: https://ants.sh/e/nevent1qqsp4slqq8awjjp90kaqxvldleuram0yzz69484aefwk02jsk85nq2gqzx966)
+
+Seriously? 
+
+The one feature that bitcoin has going for it is that it is incredibly hard to change. If all it takes to change bitcoin is a state-sponsored rumor, what are we even doing? 
+
+SMFH
+
+---
+
+### Addendum
+
+I'm not saying that we shouldn't do anything. After all, the wider industry is moving away from secp256r1, and they might have good reasons for doing so (they might just act out of an abundance of caution, though; and whatever it is, it doesn't invalidate the points made above). Chrome will stop trusting secp256r1 certificates in March 2027, which is soon. But the amount of worry in the bitcoin space right now hardly seems proportional. 
+
+Regarding bitcoin, keep in mind that there's a multitude of public bounties waiting to be collected. Gradually weakened keys with lots of sats behind them, waiting to be claimed by whoever can break the cryptography first. Not a single satoshi has moved since the rumors started.
+
+Also keep in mind that you can move to "post-quantum" cryptography today, on mainnet, as Giacomo (Link: https://www.giacomozucco.com/two-weeks-to-flatten-the-elliptic-curve/) and others (link: https://github.com/EspressoSystems/PQSB) have pointed out. But as mentioned above, if you're using an address type that doesn't reveal your public key and refrain from address reuse (which nobody should be doing ever anyway) you're very likely fine. (James said it more eloquently and with more wit than I ever could. Link: https://nitter.tiekoetter.is/jamesob/status/2130111108853760143#m - I'd also recommend listening to his latest TFTC appearance Link: https://youtu.be/Bxy2JaV5SRw)
+
+If you want to get an overview of the timeline of rumors, these notes might be a good starting point: https://www.grc.com/sn/sn-1108-notes.pdf
