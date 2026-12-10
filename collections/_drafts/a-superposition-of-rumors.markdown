@@ -26,7 +26,7 @@ Third of all, the rest of the bitcoin system is entirely unaffected. Bitcoin min
 
 Anyway. All of the above is Bitcoin 101, and it saddens me to see that so many commentators / talking heads / podcasters get these basics wrong. (Even some of the developers are confused, it seems!)
 
-It's been over a week now since the rumors started,[^timeline] and I'm still shaking my head. I thought that people would come to their senses. I thought that cooler heads would prevail. It seems that the opposite is happening, with seasoned core developers [agreeing to fast-track new signature types](https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166). Quote: "We are making the availability of post-quantum signatures in Bitcoin our top priority." Shouldn't the top priority be to ... I don't know ... not break anything?[^industry]
+It's been over a week now since the rumors started,[^timeline] and I'm still shaking my head in disbelief. I thought that people would come to their senses. I thought that cooler heads would prevail. It seems that the opposite is happening, with seasoned core developers [agreeing to fast-track new signature types](https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166). Quote: "We are making the availability of post-quantum signatures in Bitcoin our top priority." Shouldn't the top priority be to ... I don't know ... not break anything?[^industry]
 
 I wouldn't be shaking my head as hard as am if the proposal wouldn't be accompanied by panicked statements, but unfortunately it is. Quote: ["If we activate a fork in February [...] we *might* survive."](https://nitter.tiekoetter.is/TheBlueMatt/status/2130844974833131633#m)
 
