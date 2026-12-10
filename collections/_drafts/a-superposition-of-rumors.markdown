@@ -24,7 +24,7 @@ Second of all, the most commonly used address types don't even expose the public
 
 Third of all, the rest of the bitcoin system is entirely unaffected. Bitcoin mining, which is to say proof-of-work, doesn't need any secret information to provide data integrity and authenticity assurances. There is no private key, there is no certificate authority, there is no cabal of signers that determine whose "stake" is valid or not. It's all out in the open, publicly verifiable, using nothing but hashes. (I wrote about that in [Inalienable Property Rights]({% post_url /bitcoin/2022-04-03-inalienable-property-rights %}) a long time ago.)
 
-Anyway. All of the above is Bitcoin 101, and it saddens me to see that so many commentators / talking heads / podcasters get these basics wrong. (Even some of the developers and cryptographers are confused, it seems!)
+Anyway. All of the above is Bitcoin 101, and it saddens me to see that so many commentators / talking heads / podcasters get these basics wrong. (Even some of the developers and cryptographers[^gabizon] are confused, it seems!)
 
 It's been over a week now since the rumors started,[^timeline] and I'm still shaking my head. I thought that people would come to their senses. I thought that cooler heads would prevail. It seems that the opposite is happening, with seasoned core developers [agreeing to fast-track new signature types](https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166). Quote: "We are making the availability of post-quantum signatures in Bitcoin our top priority." Shouldn't the top priority be to ... I don't know ... not break anything?[^industry]
 
@@ -55,3 +55,5 @@ SMFH
 [^timeline]: If you want to get an overview of the timeline of rumors, [these notes](https://www.grc.com/sn/sn-1108-notes.pdf) might be a good starting point.
 
 [^government]: On December 2, the [NSA urged an accelerated transition to post-quantum cryptography for national security systems](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/). In their [joint statement](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/), ONCD, NSA, and CISA said companies had disclosed discoveries affecting some cryptography in use. The agencies said these advances, and I quote: "do not present an immediate and widespread threat to that cryptography."
+
+[^gabizon]: In the most recent Zero Knowledge episode, for example, Ariel Gabizon mentioned that you could just print infinite money if P-256 was broken. While this might be true for [proof-of-stake]({% link pos.md %}) coins, this is not true for bitcoin.
