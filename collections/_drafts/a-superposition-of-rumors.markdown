@@ -8,7 +8,7 @@ image: /assets/images/a-superposition-of-rumors.webp
 
 Has everyone lost their God-damn minds? The last thing I want to do is add to the pile of half-informed takes on post-quantum cryptography. But I feel like I have no choice!
 
-So, there's a rumor going around that elliptic curve cryptography has been "broken" - multiple curves, if the rumors are to be believed, but I want to specifically focus on our curve's cousin: `secp256r1`. I have to say "broken" with air-quotes, because as everyone should know by now, when cryptographers say that something is "broken" it means something very different than when normal people talk about things being broken. It means that the cryptographic assumptions aren't as strong as we thought they would be, meaning that an algorithm provides weaker protection, meaning that instead of a gazillion years it might only take a thousand years to break something. Okay. Fine.
+So, there's a rumor going around that elliptic curve cryptography has been "broken" - multiple curves, if the rumors are to be believed, but I want to specifically focus on our curve's cousin: secp256r1. I have to say "broken" with air-quotes, because as everyone should know by now, when cryptographers say that something is "broken" it means something very different than when normal people talk about things being broken. It means that the cryptographic assumptions aren't as strong as we thought they would be, meaning that an algorithm provides weaker protection, meaning that instead of a gazillion years it might only take a thousand years to break something. Okay. Fine.
 
 Keep in mind that, right now, all we have is speculation[^speculation], which is to say announcements of announcements. There is nothing of substance. There is no public demonstration of key recovery for secp256k1, let alone a practical one. The [lattice papers](https://github.com/anthropics/formal-math/tree/main/lattices/papers) that were dropped are entirely underwhelming (and, so far, unrelated to elliptic curve cryptography). The official statements tell us to move to new cryptography *now* on the one hand, while assuring us there's no immediate threat on the other hand.
 
@@ -16,7 +16,7 @@ Schizoposting by the NSA, vagueposting by everyone else.
 
 Great.[^schizoposting]
 
-Even if the curve that bitcoin uses (which is secp256k1, and thus has different parameters than the aforementioned `secp256r1` that is in everyone's TV, smart fridge, and toaster) is "broken" somehow, meaning that it can be cracked in a classical way given enough time and compute, bitcoin is still fine.[^bounties]
+Even if the curve that bitcoin uses (which is secp256k1, and thus has different parameters than the aforementioned secp256r1 that is in everyone's TV, smart fridge, and toaster) is "broken" somehow, meaning that it can be cracked in a classical way given enough time and compute, bitcoin is still fine.[^bounties]
 
 "What? Bitcoin is fine? I thought it's the end of the world!" 
 
@@ -50,7 +50,7 @@ SMFH
 
 [^sha-256]: Unless SHA-256 and RIPEMD-160 are broken too, but lucky for us there are no rumors of that sort going around right now! Phew.
 
-[^industry]: I'm not saying that we shouldn't do anything. After all, the wider industry is moving away from `secp256r1`, and they might have good reasons for doing so (they might just act out of an abundance of caution, though; and whatever it is, it doesn't invalidate the points made above). [Chrome plans to stop trusting secp256r1 certificates in March 2027](https://blog.google/security/keeping-https-connections-safe-in-chrome/), which is soon. But the amount of worry in the bitcoin space right now hardly seems proportional.
+[^industry]: I'm not saying that we shouldn't do anything. After all, the wider industry is moving away from secp256r1, and they might have good reasons for doing so (they might just act out of an abundance of caution, though; and whatever it is, it doesn't invalidate the points made above). [Chrome plans to stop trusting secp256r1 certificates in March 2027](https://blog.google/security/keeping-https-connections-safe-in-chrome/), which is soon. But the amount of worry in the bitcoin space right now hardly seems proportional.
 
 [^bounties]: Regarding bitcoin, keep in mind that there's a multitude of [public bounties](https://bitcoinpuzzle.online/puzzles/) waiting to be collected. Gradually weakened keys with lots of sats behind them, waiting to be claimed by whoever can break the cryptography first. There's almost 1,000 BTC waiting to be collected (~$45 million USD at today's prices.) Not a single satoshi has moved since the rumors started.
 
