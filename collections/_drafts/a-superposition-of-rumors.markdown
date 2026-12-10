@@ -30,6 +30,8 @@ It's been over a week now since the rumors started,[^timeline] and I'm still sha
 
 Shouldn't the top priority be to ... I don't know ... not break anything?[^industry] I wouldn't be shaking my head as hard as am if the proposal wouldn't be accompanied by panicked statements, but unfortunately it is. Quote: ["If we activate a fork in February [...] we *might* survive."](https://nitter.tiekoetter.is/TheBlueMatt/status/2130844974833131633#m)
 
+[![Screenshot of Matt Corallo’s tweet about a February fork and moving 18 million BTC by the end of 2027](/assets/images/a-superposition-of-rumors/matt-corallo-tweet.png)](https://nitter.tiekoetter.is/TheBlueMatt/status/2130844974833131633#m)
+
 Seriously? 
 
 The one feature that bitcoin has going for it is that it is incredibly hard to change. If all it takes to change bitcoin is a state-sponsored rumor, what are we even doing? 
