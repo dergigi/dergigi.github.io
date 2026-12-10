@@ -2,6 +2,7 @@
 layout: post
 title: "A Superposition of Rumors"
 author: Gigi
+image: /assets/images/a-superposition-of-rumors.webp
 ---
 
 Has everyone lost their God-damn minds? The last thing I want to do is opine on the current situation, and add to the pile of half-informed takes on post-quantum cryptography. But I feel like I have no choice!
