@@ -38,7 +38,7 @@ SMFH
 
 ---
 
-[^speculation]: read: nobody knows shit about fuck
+[^speculation]: Read: nobody knows shit about fuck
 
 [^silent-payments]: Yes, there might be edge cases with silent payments et al, but that's at worst a loss of privacy, not a loss of coins
 
