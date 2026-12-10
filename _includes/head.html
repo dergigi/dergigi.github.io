@@ -4,7 +4,7 @@
 
 {% assign card_title = page.title | default: site.title %}
 {% assign description = page.description | default: page.subtitle | default: site.description | strip %}
-{% assign card_image = page.social_image | default: page.image | default: site.default_img | absolute_url %}
+{% assign card_image = page.image | default: site.default_img | absolute_url %}
 <title>{% if page.title %}{{ page.title | escape }}{% if page.subtitle and page.layout != 'post' %} - {{ page.subtitle | escape }}{% endif %} | {% endif %}{{ site.title | escape }}</title>
 <meta name="description" content="{{ description | escape }}">
 
@@ -55,7 +55,7 @@
 
 <meta property="twitter:description" content="{{ description | escape }}">
 
-<meta name="twitter:card"  content="{% if page.social_image or page.image %}summary_large_image{% else %}summary{% endif %}">
+<meta name="twitter:card"  content="{% if page.image %}summary_large_image{% else %}summary{% endif %}">
 <meta name="twitter:image" content="{{ card_image | escape }}">
 <!-- end of Twitter cards -->
 
