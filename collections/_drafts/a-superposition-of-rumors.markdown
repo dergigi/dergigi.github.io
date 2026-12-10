@@ -34,7 +34,7 @@ I wouldn't be shaking my head as hard as am if the proposal wouldn't be accompan
 
 We *might* survive? Seriously?
 
-The one thing that bitcoin has going for it is that it is incredibly hard to change, and that will remain to be true *even if* all core devs band together and try to push a change. That said, in times like these it might be worth to pause and ask ourselves: If all it takes to change bitcoin is a state-sponsored rumor, what are we even doing?
+The one thing that bitcoin has going for it is that it is incredibly hard to change, and that will remain to be true *even if* all core devs band together and try to push a change. That said, in times like these it might be worth to pause and ask ourselves: If all it takes to change bitcoin is a state-sponsored rumor,[^government] what are we even doing?
 
 SMFH
 
@@ -53,3 +53,5 @@ SMFH
 [^mainnet]: Also keep in mind that you can move to "post-quantum" cryptography today, on mainnet, as [Giacomo](https://www.giacomozucco.com/two-weeks-to-flatten-the-elliptic-curve/) and [others](https://github.com/EspressoSystems/PQSB) have pointed out. But as mentioned above, if you're using an address type that doesn't reveal your public key and refrain from address reuse (which nobody should be doing ever anyway) you're very likely fine. ([James](https://nitter.tiekoetter.is/jamesob/status/2130111108853760143#m) said it more eloquently and with more wit than I ever could. I'd also recommend listening to [his latest TFTC appearance](https://youtu.be/Bxy2JaV5SRw))
 
 [^timeline]: If you want to get an overview of the timeline of rumors, [these notes](https://www.grc.com/sn/sn-1108-notes.pdf) might be a good starting point.
+
+[^government]: On December 2, the [NSA urged an accelerated transition to post-quantum cryptography for national security systems](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/). In their [joint statement](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/), ONCD, NSA, and CISA said companies had disclosed discoveries affecting some cryptography in use. The agencies assessed that the advances posed no immediate, widespread threat.
