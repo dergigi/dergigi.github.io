@@ -3,7 +3,12 @@ layout: post
 title: "A Superposition of Rumors"
 subtitle: "He said, she said, they said: It doesn't matter what's true, it matters that you panic!"
 author: Gigi
-image: /assets/images/a-superposition-of-rumors.webp
+date: 2026-12-10
+description: "He said, she said, they said: It doesn't matter what's true, it matters that you panic!"
+category: bitcoin
+tags:
+- Writing
+image: /assets/images/a-superposition-of-rumors.jpg
 ---
 
 Has everyone lost their God-damn minds? The last thing I want to do is add to the pile of half-informed takes on post-quantum cryptography. But I feel like I have no choice!
