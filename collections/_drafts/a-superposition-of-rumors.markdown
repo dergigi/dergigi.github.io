@@ -16,7 +16,7 @@ Schizoposting by the NSA, vagueposting by everyone else.
 
 Great.[^schizoposting]
 
-Even if the curve that bitcoin uses (which is secp256k1, and thus has different parameters than the aforementioned secp256r1 that is in everyone's TV, smart fridge, and toaster) is "broken" somehow, meaning that it can be cracked in a classical way given enough time and compute, bitcoin is still fine.[^bounties]
+Even if the curve that bitcoin uses (which is secp256k1, and thus has different parameters than the aforementioned secp256r1 that is in everyone's TV, smart fridge, and toaster) is "broken" (read: weakened), meaning that it can be cracked in a classical way given enough time and compute, bitcoin is still fine.[^bounties]
 
 "What? Bitcoin is fine? I thought it's the end of the world!" 
 
