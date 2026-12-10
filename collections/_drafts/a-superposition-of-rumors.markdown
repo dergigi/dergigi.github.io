@@ -10,7 +10,7 @@ Has everyone lost their God-damn minds? The last thing I want to do is add to th
 
 So, there's a rumor going around that elliptic curve cryptography has been "broken" - multiple curves, if the rumors are to be believed, but I want to specifically focus on our curve's cousin: `secp256r1`. I have to say "broken" with air-quotes, because as everyone should know by now, when cryptographers say that something is "broken" it means something very different than when normal people talk about things being broken. It means that the cryptographic assumptions aren't as strong as we thought they would be, meaning that an algorithm provides weaker protection, meaning that instead of a gazillion years it might only take a thousand years to break something. Okay. Fine.
 
-Keep in mind that, right now, all we have is speculation[^speculation], because all we have is rumors. There is _nothing_ of substance. The papers that were dropped are entirely underwhelming (and, so far, unrelated to elliptic curve cryptography).
+Keep in mind that, right now, all we have is speculation[^speculation], because all we have is rumors. There is nothing of substance. The papers that were dropped are entirely underwhelming (and, so far, unrelated to elliptic curve cryptography). The official statements tell us to move to new cryptography *now* on the one hand, while assuring us there's *no immediate threat* on the other hand. Schizoposting[^schizoposting] by the NSA, vagueposting by everyone else. Great.
 
 Even if the curve that bitcoin uses (which is `secp256k1`, and thus has different parameters than the aforementioned `secp256r1` that is in everyone's TV, smart fridge, and toaster) is "broken" somehow, meaning that it can be cracked in a classical way given enough time and compute, bitcoin is still fine.[^bounties]
 
@@ -55,3 +55,5 @@ SMFH
 [^timeline]: If you want to get an overview of the timeline of rumors, [these notes](https://www.grc.com/sn/sn-1108-notes.pdf) might be a good starting point.
 
 [^government]: On December 2, the [NSA urged an accelerated transition to post-quantum cryptography for national security systems](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/). In their [joint statement](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/), ONCD, NSA, and CISA said companies had disclosed discoveries affecting some cryptography in use. The agencies said these advances, and I quote: "do not present an immediate and widespread threat to that cryptography."
+
+[^schizoposting]: Reminds me of [these essays](https://counterfeitsunset.neocities.org/Schizoposting.pdf), which are great.
