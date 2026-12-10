@@ -22,7 +22,7 @@ Even if the curve that bitcoin uses (which is secp256k1, and thus has different 
 
 Look. I understand that you would think that. If I were plugged into the outrage algo 24/7, I'd probably be worried too. But I'm not. Now take a deep breath, relax, and remind yourself as to how bitcoin works.
 
-First of all, bitcoin's ledger doesn't use encryption. Thus it's not prone to "harvest now, decrypt later" attacks that most three-letter agencies are worried about (if the rumors are true)[^silent-payments].
+First of all, bitcoin's ledger doesn't use encryption. Thus it's not prone to "harvest now, decrypt later" attacks that most three-letter agencies should be worried about (if the rumors are true)[^silent-payments].
 
 Second of all, the most commonly used address types don't even expose the public key in the first place (except during the brief window of time between transaction broadcast and settlement), so any novel attack that allows someone to somehow brute-force the associated private key from a known public key is far from practical, let alone economical.[^sha-256] And if such a novel attack exists (reminder: it's all rumors!), I doubt that it could be executed in meaningful time, which is to say in less than ~10 minutes.[^mainnet]
 
