@@ -5,6 +5,7 @@ subtitle: "He said, she said, they said: It doesn't matter what's true, it matte
 author: Gigi
 date: 2026-12-10
 description: "He said, she said, they said: It doesn't matter what's true, it matters that you panic!"
+redirect_from: /superposition
 category: bitcoin
 tags:
 - Writing
