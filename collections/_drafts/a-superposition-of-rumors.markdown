@@ -5,7 +5,7 @@ author: Gigi
 image: /assets/images/a-superposition-of-rumors.webp
 ---
 
-Has everyone lost their God-damn minds? The last thing I want to do is opine on the current situation, and add to the pile of half-informed takes on post-quantum cryptography. But I feel like I have no choice!
+Has everyone lost their God-damn minds? The last thing I want to do is add to the pile of half-informed takes on post-quantum cryptography. But I feel like I have no choice!
 
 So, there's a rumor going around that elliptic curve cryptography has been "broken" - a couple of curves, if the rumors are to be believed, but I want to specifically focus on `secp256r1`. I have to say "broken" with air-quotes, because as everyone should know by now, when cryptographers say that something is "broken" it means something very different than when normal people talk about things being broken. It means that the cryptographic assumptions aren't as strong as we thought they would be, meaning that an algorithm provides weaker protection, meaning that instead of a gazillion years it might only take a thousand years to break something. Okay. Fine.
 
