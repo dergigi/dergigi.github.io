@@ -20,7 +20,7 @@ Even if the curve that bitcoin uses (which is secp256k1, and thus has different 
 
 "What? Bitcoin is fine? I thought it's the end of the world!" 
 
-Look. I understand that you would think that. If I were plugged into the outrage algo 24/7, I'd probably be worried too. But I'm not. Now take a deep breath, relax, and remind yourself as to how bitcoin works.
+Look. I understand that you would think that. If I were plugged into the outrage algo 24/7, I'd probably be worried too. But I'm not. Now take a deep breath, relax, and remind yourself how bitcoin works.
 
 First of all, bitcoin's ledger doesn't use encryption. Thus it's not prone to "harvest now, decrypt later" attacks that most three-letter agencies are worried about right now (if the rumors are true)[^silent-payments].
 
