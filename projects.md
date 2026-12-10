@@ -4,7 +4,7 @@ title: Projects
 subtitle: Words and Code for Bitcoin
 ---
 
-* Apps: [Ants](#ants), [Boris](#boris), [Castr.me](#castrme), [Dear Nostr](#dear-nostr), [GM Gallery](#gm-gallery), [Lookmarks](#lookmarks), [njump.to](#njumpto), [VibeLine](#vibeline)
+* Apps: [Ants](#ants), [Boris](#boris), [Castr.me](#castrme), [Dear Nostr](#dear-nostr), [Feather](#feather), [GM Gallery](#gm-gallery), [Goop](#goop), [Lookmarks](#lookmarks), [njump.to](#njumpto), [VibeLine](#vibeline)
 * Books: [21 Ways](#21-ways), [21 Lessons](#21-lessons), [21 Lektionen](#21-lektionen)
 * Code: [Lightning Login](#lightning-login), [Quotable Satoshi](#quotable-satoshi-twitter-bot), [Misc.](#code-contributions)
 * Contributions: [Bitcoin Times](#contribution-the-bitcoin-times), [Citadel 21](#contribution-citadel-21), [21ism](#contribution-21ism-bitcoin-art-collective), [Reckless VR](#contribution-reckless-vr), [Human B](#contribution-human-b)
@@ -12,7 +12,7 @@ subtitle: Words and Code for Bitcoin
 * Games: [Fly Pingu Fly](#fly-pingu-fly), [Unicorn vs Snakes](#unicorn-vs-snakes)
 * Nonprofits: [OpenSats](#opensats), [Sovereign Engineering](#sovereign-engineering)
 * Podcasts: [Einundzwanzig](#einundzwanzig), [Closing the Loop](#closing-the-loop), [No Solutions](#no-solutions)
-* Sites: [Opsec Swag](#opsec-swag), [Secret Satsa](#secret-satsa), [Twentyone World](#twentyone-world), [Fucking Shitcoins](#fucking-shitcoins)
+* Sites: [dergigi.org](#dergigiorg), [Opsec Swag](#opsec-swag), [Secret Satsa](#secret-satsa), [Twentyone World](#twentyone-world), [Fucking Shitcoins](#fucking-shitcoins)
 
 If you want to stay in touch and keep an eye on what I'm working on, find me on [nostr][nostr] as [@dergigi.com](https://njump.to/dergigi.com)—that's where I'm most active and responsive.
 
@@ -25,13 +25,15 @@ opinionated search interface that makes it easy to find and discover content acr
 nostrverse. With support for complex search queries, profile lookups, and direct entity
 resolution, Ants helps you navigate the decentralized social network with ease. The project
 was birthed at [Sovereign Engineering](#sovereign-engineering) and uses [Vertex](https://vertexlab.io)
-for personalized profile lookups and search ranking.
+for personalized profile lookups and search ranking. It is also available as a native
+Android app on Zapstore.
 
 {% include image.html path="/assets/images/bitcoin/projects/ants.png" link="https://ants.sh" %}
 
 * Website: [ants.sh][ants]
+* Android: [Zapstore](https://zapstore.dev/apps/org.dergigi.ants)
 * Nostr: [@ants.sh](https://njump.to/npub1u5c0jv80kdhvrks0tujf457m3m03ndn82u9v4wqheqsct4tzazyscug8td)
-* Source: [GitHub](https://github.com/dergigi/ants)
+* Source: [Web](https://github.com/dergigi/ants), [Android](https://github.com/dergigi/ants-android)
 
 [ants]: https://ants.sh/
 
@@ -78,6 +80,24 @@ Android app on Zapstore.
 
 [dearnostr]: https://www.dearnostr.com/
 
+### Feather
+
+[Feather][feather] is a native Android client for Nostr. It lets you read notes and
+articles, browse photos, post, reply, react with custom emoji, and send Lightning
+zaps from a minimal Android interface. It signs through Android signers such as
+Amber, uses public relay lists for discovery, and uploads images to the Blossom
+servers listed on your profile.
+
+{% include image.html path="/assets/images/bitcoin/projects/feather.png" link="https://feather.dergigi.com" %}
+
+* Website: [feather.dergigi.com][feather]
+* Android: [Zapstore](https://zapstore.dev/apps/org.dergigi.feather)
+* Nostr: [@feather](https://njump.to/npub1r7u5wcxpv0fknn486uarrlset92caxntmwn22nvw2fjan630m03stxw3t3)
+* Releases: [GitHub](https://github.com/dergigi/feather/releases/latest)
+* Source: [GitHub](https://github.com/dergigi/feather)
+
+[feather]: https://feather.dergigi.com/
+
 ### GM Gallery
 
 [GM Gallery][gm-gallery] is a view-only Nostr client that shows my daily "GM" posts that contain an image, laid out in a masonry gallery. It filters a profile's notes client-side, keeping the ones that mention `gm` and link at least one image, then renders the extracted images in a grid that collapses to a single column on mobile. Point it at any npub or NIP-05 address to see someone else's gallery, since relays are discovered via the outbox model. Sibling instances slice things differently: [gn.dergigi.com](https://gn.dergigi.com) for GN posts, [bw.dergigi.com](https://bw.dergigi.com) for black-and-white images, [img.dergigi.com](https://img.dergigi.com) for all image posts, and [gif.dergigi.com](https://gif.dergigi.com) for gifs only. Built with [applesauce](https://applesauce.build/), React, Vite, and TypeScript.
@@ -88,6 +108,21 @@ Android app on Zapstore.
 * Source: [GitHub](https://github.com/dergigi/gm-gallery)
 
 [gm-gallery]: https://gm.dergigi.com/
+
+### Goop
+
+[Goop][goop] is a simple NIP-17 client for secure messaging on Nostr. It is my
+fork of [Coop](https://git.reya.info/reya/coop), available for macOS, Windows, and
+Linux. Goop is built for keyboard-heavy workflows, with shortcuts for inboxes,
+requests, profile search, text search, tabs, settings, and relay management.
+
+{% include image.html path="/assets/images/bitcoin/projects/goop.png" link="https://github.com/dergigi/goop" %}
+
+* Source: [GitHub](https://github.com/dergigi/goop)
+* Releases: [GitHub](https://github.com/dergigi/goop/releases/latest)
+* Usage: [dergigi.com/goop](https://dergigi.com/goop/)
+
+[goop]: https://github.com/dergigi/goop
 
 ### lookmarks
 
@@ -269,6 +304,16 @@ privacy. The site is no longer online.
 
 * Source: [GitHub](https://github.com/seetee-io/lnurl-auth-demo)
 
+
+### dergigi.org
+
+[dergigi.org][dergigi-org] is a collection of my side projects and weekend projects, including the apps I've built over the last few months.
+
+{% include image.html path="/assets/images/bitcoin/projects/dergigi-org.jpg" link="https://dergigi.org/" alt="dergigi.org project artwork" %}
+
+* Website: [dergigi.org][dergigi-org]
+
+[dergigi-org]: https://dergigi.org/
 
 ### Opsec Swag
 
