@@ -38,7 +38,7 @@ I wouldn't be shaking my head as hard as am if the proposal wouldn't be accompan
 
 We *might* survive? Seriously?
 
-The one thing that bitcoin has going for it is that it is incredibly hard to change, and that will remain to be true *even if* all core devs band together and try to push a change. That said, in times like these it might be worth to pause and ask ourselves: If all it takes to change bitcoin is a [state-sponsored](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/) rumor, what are we even doing?[^government]
+The one thing that bitcoin has going for it is that it is incredibly hard to change, and that will remain to be true *even if* all core devs band together and try to push a change. That said, in times like these it might be worth to pause and ask ourselves: If all it takes to change bitcoin is a state-sponsored rumor, what are we even doing?[^government]
 
 SMFH
 
