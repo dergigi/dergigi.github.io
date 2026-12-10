@@ -48,7 +48,7 @@ SMFH
 
 [^silent-payments]: Yes, there might be edge cases with silent payments et al, but that's at worst a loss of privacy, not a loss of coins
 
-[^sha-256]: Unless SHA-256 is broken too, but lucky for us there are no rumors of that sort going around right now! Phew.
+[^sha-256]: Unless SHA-256 and RIPEMD-160 are broken too, but lucky for us there are no rumors of that sort going around right now! Phew.
 
 [^industry]: I'm not saying that we shouldn't do anything. After all, the wider industry is moving away from `secp256r1`, and they might have good reasons for doing so (they might just act out of an abundance of caution, though; and whatever it is, it doesn't invalidate the points made above). [Chrome will stop trusting secp256r1 certificates in March 2027](https://blog.google/security/keeping-https-connections-safe-in-chrome/), which is soon. But the amount of worry in the bitcoin space right now hardly seems proportional.
 
