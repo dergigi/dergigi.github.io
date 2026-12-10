@@ -4,11 +4,14 @@ title: "A Superposition of Rumors"
 subtitle: "He said, she said, they said: It doesn't matter what's true, it matters that you panic!"
 author: Gigi
 date: 2026-12-10
+blocktime: 979570
 description: "He said, she said, they said: It doesn't matter what's true, it matters that you panic!"
 redirect_from: /superposition
 category: bitcoin
 tags:
+- Bitcoin
 - Writing
+- thoughts
 image: /assets/images/a-superposition-of-rumors.jpg
 ---
 
