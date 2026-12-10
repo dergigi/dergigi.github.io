@@ -38,9 +38,9 @@ SMFH
 
 ---
 
-[^speculation]: "read: nobody knows shit about fuck"
+[^speculation]: read: nobody knows shit about fuck
 
-[^silent-payments]: yes, there might be edge cases with silent payments et al, but that's at worst a loss of privacy, not a loss of coins
+[^silent-payments]: Yes, there might be edge cases with silent payments et al, but that's at worst a loss of privacy, not a loss of coins
 
 [^sha-256]: Unless SHA-256 is broken too, but lucky for us there are no rumors of that sort going around right now! Phew.
 
