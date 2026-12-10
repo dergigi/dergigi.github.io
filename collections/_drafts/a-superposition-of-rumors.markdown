@@ -24,7 +24,7 @@ Second of all, the most commonly used address types don't even expose the public
 
 Third of all, the rest of the bitcoin system is entirely unaffected. Bitcoin mining, which is to say proof-of-work, doesn't need any secret information to provide data integrity and authenticity assurances. There is no private key, there is no certificate authority, there is no cabal of signers that determine whose "stake" is valid or not. It's all out in the open, publicly verifiable, using nothing but hashes. (I wrote about that in [Inalienable Property Rights]({% post_url /bitcoin/2022-04-03-inalienable-property-rights %}) a long time ago.)
 
-Anyway. All of the above is Bitcoin 101, and it saddens me to see that so many commentators / talking heads / podcasters get these basics wrong. (Even some of the developers are confused, it seems!) 
+Anyway. All of the above is Bitcoin 101, and it saddens me to see that so many commentators / talking heads / podcasters get these basics wrong. (Even some of the developers and cryptographers are confused, it seems!)
 
 It's been over a week now since the rumors started,[^timeline] and I'm still shaking my head. I thought that people would come to their senses. I thought that cooler heads would prevail. It seems that the opposite is happening, with seasoned core developers [agreeing to fast-track new signature types](https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166). Quote: "We are making the availability of post-quantum signatures in Bitcoin our top priority." Shouldn't the top priority be to ... I don't know ... not break anything?[^industry]
 
