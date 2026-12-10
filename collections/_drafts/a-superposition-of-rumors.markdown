@@ -46,7 +46,7 @@ SMFH
 
 [^sha-256]: Unless SHA-256 is broken too, but lucky for us there are no rumors of that sort going around right now! Phew.
 
-[^industry]: I'm not saying that we shouldn't do anything. After all, the wider industry is moving away from `secp256r1`, and they might have good reasons for doing so (they might just act out of an abundance of caution, though; and whatever it is, it doesn't invalidate the points made above). [Chrome will stop trusting `secp256r1` certificates in March 2027](https://blog.google/security/keeping-https-connections-safe-in-chrome/), which is soon. But the amount of worry in the bitcoin space right now hardly seems proportional.
+[^industry]: I'm not saying that we shouldn't do anything. After all, the wider industry is moving away from `secp256r1`, and they might have good reasons for doing so (they might just act out of an abundance of caution, though; and whatever it is, it doesn't invalidate the points made above). [Chrome will stop trusting secp256r1 certificates in March 2027](https://blog.google/security/keeping-https-connections-safe-in-chrome/), which is soon. But the amount of worry in the bitcoin space right now hardly seems proportional.
 
 [^bounties]: Regarding bitcoin, keep in mind that there's a multitude of [public bounties](https://bitcoinpuzzle.online/puzzles/) waiting to be collected. Gradually weakened keys with lots of sats behind them, waiting to be claimed by whoever can break the cryptography first. There's almost 1,000 BTC waiting to be collected (~$45 million USD at today's prices.) Not a single satoshi has moved since the rumors started.
 
