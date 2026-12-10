@@ -10,13 +10,13 @@ Has everyone lost their God-damn minds? The last thing I want to do is add to th
 
 So, there's a rumor going around that elliptic curve cryptography has been "broken" - multiple curves, if the rumors are to be believed, but I want to specifically focus on our curve's cousin: `secp256r1`. I have to say "broken" with air-quotes, because as everyone should know by now, when cryptographers say that something is "broken" it means something very different than when normal people talk about things being broken. It means that the cryptographic assumptions aren't as strong as we thought they would be, meaning that an algorithm provides weaker protection, meaning that instead of a gazillion years it might only take a thousand years to break something. Okay. Fine.
 
-Keep in mind that, right now, all we have is speculation[^speculation], which is to say announcements of announcements. There is nothing of substance. There is no public demonstration of key recovery for `secp256k1`, let alone a practical one. The [lattice papers](https://github.com/anthropics/formal-math/tree/main/lattices/papers) that were dropped are entirely underwhelming (and, so far, unrelated to elliptic curve cryptography). The official statements tell us to move to new cryptography *now* on the one hand, while assuring us there's no immediate threat on the other hand.
+Keep in mind that, right now, all we have is speculation[^speculation], which is to say announcements of announcements. There is nothing of substance. There is no public demonstration of key recovery for secp256k1, let alone a practical one. The [lattice papers](https://github.com/anthropics/formal-math/tree/main/lattices/papers) that were dropped are entirely underwhelming (and, so far, unrelated to elliptic curve cryptography). The official statements tell us to move to new cryptography *now* on the one hand, while assuring us there's no immediate threat on the other hand.
 
 Schizoposting by the NSA, vagueposting by everyone else.
 
 Great.[^schizoposting]
 
-Even if the curve that bitcoin uses (which is `secp256k1`, and thus has different parameters than the aforementioned `secp256r1` that is in everyone's TV, smart fridge, and toaster) is "broken" somehow, meaning that it can be cracked in a classical way given enough time and compute, bitcoin is still fine.[^bounties]
+Even if the curve that bitcoin uses (which is secp256k1, and thus has different parameters than the aforementioned `secp256r1` that is in everyone's TV, smart fridge, and toaster) is "broken" somehow, meaning that it can be cracked in a classical way given enough time and compute, bitcoin is still fine.[^bounties]
 
 "What? Bitcoin is fine? I thought it's the end of the world!" 
 
