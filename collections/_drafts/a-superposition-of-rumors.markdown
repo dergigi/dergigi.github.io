@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "A Superposition of Rumors"
-subtitle: "He said, she said, they said. It doesn't matter what's true, it matters that you panic!"
+subtitle: "He said, she said, they said: It doesn't matter what's true, it matters that you panic!"
 author: Gigi
 image: /assets/images/a-superposition-of-rumors.webp
 ---
