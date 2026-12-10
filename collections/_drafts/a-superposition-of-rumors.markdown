@@ -60,4 +60,4 @@ SMFH
 
 [^government]: On December 2, the [NSA urged an accelerated transition to post-quantum cryptography for national security systems](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/). In their [joint statement](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/), ONCD, NSA, and CISA said companies had disclosed discoveries affecting some cryptography in use. The agencies said these advances, and I quote: "do not present an immediate and widespread threat to that cryptography."
 
-[^schizoposting]: Reminds me of [these essays](https://counterfeitsunset.neocities.org/Schizoposting.pdf), which are great.
+[^schizoposting]: Reminds me of [these essays](https://counterfeitsunset.neocities.org/Schizoposting.pdf), which are great indeed!
