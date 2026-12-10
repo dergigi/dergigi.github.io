@@ -34,7 +34,7 @@ Shouldn't the top priority be to ... I don't know ... not break anything?[^indus
 
 We *might* survive? Seriously?
 
-The one feature that bitcoin has going for it is that it is incredibly hard to change. If all it takes to change bitcoin is a state-sponsored rumor, what are we even doing? 
+The one thing that bitcoin has going for it is that it is incredibly hard to change, and that will remain to be true *even if* all core devs band together and try to push a change. That said, in times like these it might be worth to pause and ask ourselves: If all it takes to change bitcoin is a state-sponsored rumor, what are we even doing?
 
 SMFH
 
