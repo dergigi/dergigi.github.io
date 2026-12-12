@@ -8,8 +8,8 @@ subtitle: Der Who?
 than usual. I check my mail about once a month, and my DMs not much more often
 than that.~~
 
-I don't do DMs or emails. If you want to reach me, tagging me on [nostr](/nostr)
-is probably your best bet. I have to focus on [my health](/lethargy) and sanity,
+I don't do DMs or emails right now. If you want to reach me, tagging me on [nostr](/nostr)
+is probably your best bet. I have to focus on [my family's health](/cancer) as well as [my sanity](/suicide),
 so the likelihood of me reading (or replying to) any messages is very very
 (very) low.
 
