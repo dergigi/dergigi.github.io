@@ -1,6 +1,6 @@
 ---
 layout: thread
-social_image: /assets/images/bitcoin/2019-10-30-circularity/08.png
+social_image: /assets/images/social/threads/circularity.jpg
 title: "Circularity"
 subtitle: "A thread about Bitcoin, religion, mirrors, my rabbit
 hole journey, and where Bitcoin (and bitcoiners) might go in the next
