@@ -1,5 +1,6 @@
 ---
 layout: thread
+social_image: /assets/images/coal-miners-btc.jpg
 title: "PoW is essential"
 subtitle: "A failure to understand proof of work is a failure to understand Bitcoin."
 date: 2021-03-13

@@ -1,5 +1,6 @@
 ---
 layout: thread
+social_image: /assets/images/bitcoin-is-time.jpg
 title: "Time Requires Heat"
 subtitle: "Why proof-of-work is not optional."
 date: 2022-03-12

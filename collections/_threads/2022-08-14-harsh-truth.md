@@ -1,5 +1,6 @@
 ---
 layout: thread
+social_image: /assets/images/bitcoin/2022-08-14-a-harsh-truth/welcome-to-the-party.png
 title: "A Harsh Truth"
 subtitle: "We tried to warn you..."
 date: 2022-08-14

@@ -1,5 +1,6 @@
 ---
 layout: thread
+social_image: /assets/images/btc-waking-up.jpg
 title: "Physical Limits"
 subtitle: "On the physical limits of consensus."
 date: 2022-03-25
