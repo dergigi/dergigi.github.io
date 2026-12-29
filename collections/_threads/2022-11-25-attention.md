@@ -1,5 +1,6 @@
 ---
 layout: thread
+social_image: /assets/images/photography/2022-12-30-displays/eye.jpg
 title: "Attention is a Terrible Currency"
 subtitle: "The internet never had a native currency, so it had to use a surrogate: attention."
 date: 2022-11-25
