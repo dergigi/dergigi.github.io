@@ -1,6 +1,6 @@
 ---
 layout: thread
-social_image: /assets/images/bitcoin/2020-07-21-true-names-not-required/shitcoin-sea.jpg
+social_image: /assets/images/social/threads/why-shitcoins-are-a-waste-of-your-time.jpg
 title: "Why shitcoins are a waste of your time"
 subtitle: "A thread on competition, money, and energy."
 date: 2021-12-12

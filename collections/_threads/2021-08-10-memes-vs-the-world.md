@@ -1,6 +1,6 @@
 ---
 layout: thread
-social_image: /assets/images/bitcoin/2021-08-10-memes-vs-the-world/bitcoin-zitadelle-en-trans.008.png
+social_image: /assets/images/social/threads/memes-vs-the-world.jpg
 title: "Memes vs The World"
 subtitle: "This is our meme world, everyone else is just living in it."
 date: 2021-08-10

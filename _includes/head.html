@@ -18,6 +18,11 @@
 <meta property="og:site_name" content="{{ site.title }}">
 <meta property="og:description" content="{{ description | escape }}">
 <meta property="og:image" content="{{ card_image | escape }}">
+{% if page.social_image contains '/assets/images/social/threads/' %}
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+{% endif %}
 
 <!-- Lightning Address for Alby's Value4Value extensions -->
 {% capture shortName %}{{ page.redirect_from | replace: '/', '' }}{% endcapture %}

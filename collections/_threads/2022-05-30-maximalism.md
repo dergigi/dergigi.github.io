@@ -1,6 +1,6 @@
 ---
 layout: thread
-social_image: /assets/images/bitcoin/2022-05-30-maximalism/honeycombs.jpg
+social_image: /assets/images/social/threads/maximalism.jpg
 title: "Maximalism"
 subtitle: "I am a Bitcoin maximalist from first principles, not by choice. I reasoned myself into maximalism, and you can too."
 date: 2022-05-30

@@ -1,6 +1,6 @@
 ---
 layout: thread
-social_image: /assets/images/birds.jpg
+social_image: /assets/images/social/threads/understand-peace.jpg
 title: "Understand Peace"
 subtitle: "Want to Understand Bitcoin? Understand Peace."
 date: 2022-05-04
