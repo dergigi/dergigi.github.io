@@ -4,12 +4,14 @@
 {% if sode.link %}{% assign link = sode.link %}{% endif %}
 <li>
   <small><b>{{ sode.date | date: "%Y-%m-%d" }}</b></small>
+  {% if link %}
   <a href="{{ link }}" target="_blank" title="Released on {{ sode.date }} by {{ sode.host }}">
+  {% endif %}
     {% if sode.star %} ⭐ {% endif %}
     <!-- {% if sode.youtube %}📺{% else %}🎧{% endif %} -->
     {{ sode.podname }}
     {% if sode.sode %}#{{ sode.sode }} {% endif %}
-  </a>
+  {% if link %}</a>{% endif %}
   <small>
     {% if sode.podlink %}<a href="{{ sode.podlink }}" target="_blank"><i class="fa-solid fa-podcast"></i></a>{% endif %}
     {% if sode.youtube %}<a href="{{ sode.youtube }}" target="_blank"><i class="fa-brands fa-youtube"></i></a>{% endif %}
