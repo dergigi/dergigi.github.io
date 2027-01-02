@@ -71,7 +71,7 @@ Some of my writing and speech was [remixed][license] as videos and memes and VR 
 - **2022-01-18** - [The Implications of Outlawing Bitcoin][till-law] by Till Musshoff
 - **2022-01-18** - [🇩🇪 Die Konsequenzen eines Bitcoin-Verbots][till-law-de] by Till Musshoff
 - **2021-12-21** - [🇩🇪 Weihnachtsgedicht][gedicht] by Einundzwanzig
-- **2021-08-10** - [Bitcoin is Interstellar][interstellar] by Nakadai Mon
+- **2021-08-10** - Bitcoin is Interstellar by Nakadai Mon
 - **2021-07-31** - [Proof of Work][pow-video] by yungfi
 - **2021-04-06** - [21 Lessons in VR][21lessons-vr] by BITPAINT
 - **2021-03-15** - [Bitcoin is Time][till-time] by Till Musshoff
@@ -79,7 +79,6 @@ Some of my writing and speech was [remixed][license] as videos and memes and VR 
 [till-law]: https://youtu.be/zmGKUflR6lc
 [till-law-de]: https://youtu.be/AIkICEUrVwU
 [gedicht]: https://youtu.be/cVVzy1J5PhM
-[interstellar]: https://youtu.be/hka3fVJQL7U
 [pow-video]: https://youtu.be/VfEnzaHAT-g
 [21lessons-vr]: https://21lessons.com/vr/
 [till-time]: https://youtu.be/uX06_g2c9DA
